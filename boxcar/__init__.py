@@ -24,6 +24,7 @@ from .userns import UserNamespaceSpec, IDMapping
 from .apparmor import AppArmorProfileSpec, AppArmorRule
 from .devices import DeviceCgroupSpec, DeviceRule
 from .rlimits import RlimitsSpec, RlimitEntry
+from .blkio import BlkioCgroupSpec, BlkioThrottleDevice
 
 __all__ = [
     "DockerRegistryClient",
@@ -55,4 +56,6 @@ __all__ = [
     "DeviceRule",
     "RlimitsSpec",
     "RlimitEntry",
+    "BlkioCgroupSpec",
+    "BlkioThrottleDevice",
 ]
