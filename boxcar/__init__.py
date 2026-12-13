@@ -25,6 +25,7 @@ from .apparmor import AppArmorProfileSpec, AppArmorRule
 from .devices import DeviceCgroupSpec, DeviceRule
 from .rlimits import RlimitsSpec, RlimitEntry
 from .blkio import BlkioCgroupSpec, BlkioThrottleDevice
+from .hugetlb import HugetlbCgroupSpec, HugepageLimitEntry
 
 __all__ = [
     "DockerRegistryClient",
@@ -58,4 +59,6 @@ __all__ = [
     "RlimitEntry",
     "BlkioCgroupSpec",
     "BlkioThrottleDevice",
+    "HugetlbCgroupSpec",
+    "HugepageLimitEntry",
 ]
