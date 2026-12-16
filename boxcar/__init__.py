@@ -26,6 +26,7 @@ from .devices import DeviceCgroupSpec, DeviceRule
 from .rlimits import RlimitsSpec, RlimitEntry
 from .blkio import BlkioCgroupSpec, BlkioThrottleDevice
 from .hugetlb import HugetlbCgroupSpec, HugepageLimitEntry
+from .cpuset import CpusetCgroupSpec, parse_cpu_range, format_cpu_range
 
 __all__ = [
     "DockerRegistryClient",
@@ -61,4 +62,7 @@ __all__ = [
     "BlkioThrottleDevice",
     "HugetlbCgroupSpec",
     "HugepageLimitEntry",
+    "CpusetCgroupSpec",
+    "parse_cpu_range",
+    "format_cpu_range",
 ]
