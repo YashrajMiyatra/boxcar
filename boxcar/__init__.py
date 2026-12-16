@@ -27,6 +27,7 @@ from .rlimits import RlimitsSpec, RlimitEntry
 from .blkio import BlkioCgroupSpec, BlkioThrottleDevice
 from .hugetlb import HugetlbCgroupSpec, HugepageLimitEntry
 from .cpuset import CpusetCgroupSpec, parse_cpu_range, format_cpu_range
+from .uts import UTSNamespaceSpec, validate_hostname
 
 __all__ = [
     "DockerRegistryClient",
@@ -65,4 +66,6 @@ __all__ = [
     "CpusetCgroupSpec",
     "parse_cpu_range",
     "format_cpu_range",
+    "UTSNamespaceSpec",
+    "validate_hostname",
 ]
