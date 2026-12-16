@@ -29,6 +29,7 @@ from .hugetlb import HugetlbCgroupSpec, HugepageLimitEntry
 from .cpuset import CpusetCgroupSpec, parse_cpu_range, format_cpu_range
 from .uts import UTSNamespaceSpec, validate_hostname
 from .ipc import IPCNamespaceSpec, parse_shm_size
+from .timens import TimeNamespaceSpec, ClockOffset
 
 __all__ = [
     "DockerRegistryClient",
@@ -71,4 +72,6 @@ __all__ = [
     "validate_hostname",
     "IPCNamespaceSpec",
     "parse_shm_size",
+    "TimeNamespaceSpec",
+    "ClockOffset",
 ]
