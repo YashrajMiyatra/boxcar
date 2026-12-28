@@ -30,6 +30,7 @@ from .cpuset import CpusetCgroupSpec, parse_cpu_range, format_cpu_range
 from .uts import UTSNamespaceSpec, validate_hostname
 from .ipc import IPCNamespaceSpec, parse_shm_size
 from .timens import TimeNamespaceSpec, ClockOffset
+from .pidns import PIDNamespaceSpec
 
 __all__ = [
     "DockerRegistryClient",
@@ -74,4 +75,5 @@ __all__ = [
     "parse_shm_size",
     "TimeNamespaceSpec",
     "ClockOffset",
+    "PIDNamespaceSpec",
 ]
