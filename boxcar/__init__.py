@@ -31,6 +31,7 @@ from .uts import UTSNamespaceSpec, validate_hostname
 from .ipc import IPCNamespaceSpec, parse_shm_size
 from .timens import TimeNamespaceSpec, ClockOffset
 from .pidns import PIDNamespaceSpec
+from .netns import NetworkNamespaceSpec
 
 __all__ = [
     "DockerRegistryClient",
@@ -76,4 +77,5 @@ __all__ = [
     "TimeNamespaceSpec",
     "ClockOffset",
     "PIDNamespaceSpec",
+    "NetworkNamespaceSpec",
 ]
