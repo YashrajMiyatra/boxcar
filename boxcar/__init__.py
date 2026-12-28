@@ -32,6 +32,7 @@ from .ipc import IPCNamespaceSpec, parse_shm_size
 from .timens import TimeNamespaceSpec, ClockOffset
 from .pidns import PIDNamespaceSpec
 from .netns import NetworkNamespaceSpec
+from .rootfs_prop import RootfsPropagationSpec, VALID_PROPAGATION_MODES
 
 __all__ = [
     "DockerRegistryClient",
@@ -78,4 +79,6 @@ __all__ = [
     "ClockOffset",
     "PIDNamespaceSpec",
     "NetworkNamespaceSpec",
+    "RootfsPropagationSpec",
+    "VALID_PROPAGATION_MODES",
 ]
