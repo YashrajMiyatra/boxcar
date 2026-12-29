@@ -33,6 +33,7 @@ from .timens import TimeNamespaceSpec, ClockOffset
 from .pidns import PIDNamespaceSpec
 from .netns import NetworkNamespaceSpec
 from .rootfs_prop import RootfsPropagationSpec, VALID_PROPAGATION_MODES
+from .mount_opts import MountOptionsSpec
 
 __all__ = [
     "DockerRegistryClient",
@@ -81,4 +82,5 @@ __all__ = [
     "NetworkNamespaceSpec",
     "RootfsPropagationSpec",
     "VALID_PROPAGATION_MODES",
+    "MountOptionsSpec",
 ]
