@@ -8,7 +8,7 @@
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Dependencies](https://img.shields.io/badge/dependencies-zero-success.svg)](https://github.com)
-[![Tests](https://img.shields.io/badge/tests-77%20passing-3fb950.svg)](tests/)
+[![Tests](https://img.shields.io/badge/tests-93%20passing-3fb950.svg)](tests/)
 
 *A minimalist container engine inspired by `runc` and Docker, built from first principles using pure Python.*
 
@@ -34,7 +34,7 @@ flowchart LR
 
 ### Core Capabilities
 - **OCI & Docker Registry v2 Client**: Exchanges bearer tokens with `auth.docker.io`, parses manifests, and extracts `.tar.gz` layer blobs into root filesystems.
-- **Process Sandboxing & Isolation**: Enforces `setsid`, `chroot`, clean environment injection, `UserNamespaceSpec` (UID/GID maps), `LinuxCapabilitiesSpec`, `SeccompFilterSpec`, and `AppArmorProfileSpec`.
+- **Process Sandboxing & Isolation**: Enforces `setsid`, `chroot`, clean environment injection, Linux namespaces (`UserNamespaceSpec`, `UTSNamespaceSpec`, `IPCNamespaceSpec`, `TimeNamespaceSpec`, `PIDNamespaceSpec`, `NetworkNamespaceSpec`), `RootfsPropagationSpec`, `LinuxCapabilitiesSpec`, `SeccompFilterSpec`, and `AppArmorProfileSpec`.
 - **Cgroups v2 & POSIX Resource Controllers**: `CPUBandwidthQuota`, `MemoryLimitSpec`, `PIDLimitSpec`, `DeviceCgroupSpec`, `BlkioCgroupSpec` (`io.max`), `HugetlbCgroupSpec` (`hugetlb.<size>.max`), `RlimitsSpec`, and `OOMScoreAdjustSpec`.
 - **Container Lifecycle & Healthchecks**: `HealthCheckRunner`, `LifecycleManager`, `VolumeManager`, and `NetworkManager` (`VethPair`).
 
@@ -72,7 +72,7 @@ python3 -m boxcar.cli run -e APP_ENV=production -m 64 alpine /bin/sh -c "echo \$
 
 ## 🧪 Testing
 
-Run the automated test suite (**77 unit tests passing**):
+Run the automated test suite (**93 unit tests passing**):
 
 ```bash
 python3 -m unittest discover -s tests -v
