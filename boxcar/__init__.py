@@ -34,6 +34,7 @@ from .pidns import PIDNamespaceSpec
 from .netns import NetworkNamespaceSpec
 from .rootfs_prop import RootfsPropagationSpec, VALID_PROPAGATION_MODES
 from .mount_opts import MountOptionsSpec
+from .overlay import OverlayMountSpec
 
 __all__ = [
     "DockerRegistryClient",
@@ -83,4 +84,5 @@ __all__ = [
     "RootfsPropagationSpec",
     "VALID_PROPAGATION_MODES",
     "MountOptionsSpec",
+    "OverlayMountSpec",
 ]
