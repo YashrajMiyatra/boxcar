@@ -36,6 +36,7 @@ from .rootfs_prop import RootfsPropagationSpec, VALID_PROPAGATION_MODES
 from .mount_opts import MountOptionsSpec
 from .overlay import OverlayMountSpec
 from .tmpfs import TmpfsMountSpec
+from .freezer import CgroupFreezerSpec
 
 __all__ = [
     "DockerRegistryClient",
@@ -87,4 +88,5 @@ __all__ = [
     "MountOptionsSpec",
     "OverlayMountSpec",
     "TmpfsMountSpec",
+    "CgroupFreezerSpec",
 ]
