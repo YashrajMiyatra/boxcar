@@ -38,6 +38,7 @@ from .overlay import OverlayMountSpec
 from .tmpfs import TmpfsMountSpec
 from .freezer import CgroupFreezerSpec
 from .swap import SwapCgroupSpec
+from .env_file import EnvFileLoader
 
 __all__ = [
     "DockerRegistryClient",
@@ -91,4 +92,5 @@ __all__ = [
     "TmpfsMountSpec",
     "CgroupFreezerSpec",
     "SwapCgroupSpec",
+    "EnvFileLoader",
 ]
